@@ -79,8 +79,6 @@ def page(theme, width, banner):
         y += 64
 
     heading("$ whoami")
-    out.append(t(0, y + 16, HEADLINE, 20, c["title"], extra='font-weight="600"'))
-    y += 46
     for line in textwrap.wrap(INTRO, 108 if wide else 50):
         out.append(t(0, y + 12, line, 16, c["body"]))
         y += 25

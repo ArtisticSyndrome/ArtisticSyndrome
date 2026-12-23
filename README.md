@@ -6,7 +6,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/page/phone-light.svg">
   <source media="(max-width: 600px)" srcset="assets/page/phone-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/page/desktop-light.svg">
-  <img src="assets/page/desktop-dark.svg" width="100%" alt="Vedant Wagh: SDE, AI, cloud. Software developer. I build web and mobile apps and the cloud bits under them. I write skills and instructions for AI agents, experiment with weird things, and have major OCD about getting them right. AWS Certified Solutions Architect. Projects: rover, sagecrawl, lofiwallet, pokedex. Toolbox: Dart, TypeScript, Kotlin, Python, Rust, Flutter, React Native, Next.js, Claude Code, AWS, GCP, PostgreSQL.">
+  <img src="assets/page/desktop-dark.svg" width="100%" alt="Vedant Wagh: SDE, AI, cloud. I build web and mobile apps and the cloud bits under them. I write skills and instructions for AI agents, experiment with weird things, and have major OCD about getting them right. AWS Certified Solutions Architect. Projects: rover, sagecrawl, lofiwallet, pokedex. Toolbox: Dart, TypeScript, Kotlin, Python, Rust, Flutter, React Native, Next.js, Claude Code, AWS, GCP, PostgreSQL.">
 </picture>
 
 Also in the directory: **[mylist →](https://github.com/ArtisticSyndrome/mylist)**, something for my forgetful arse that needs to remember what I watched and what I didn't.
