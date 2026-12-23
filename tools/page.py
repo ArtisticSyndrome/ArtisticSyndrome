@@ -18,7 +18,6 @@ THEMES = {
     "light": dict(title="#1f1e22", body="#3d3b43", muted="#6e6c75", rule="#d0d7de", chip="#eff1f3", dots="#000000"),
 }
 
-HEADLINE = "Software developer."
 INTRO = (
     "I build web and mobile apps and the cloud bits under them. "
     "I write skills and instructions for AI agents, then argue with them about following them. "
